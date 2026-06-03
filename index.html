@@ -1,0 +1,985 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MIKA Web & Publicity Services - Agencia de marketing digital en Ecuador. Creamos páginas web, campañas publicitarias, videos y fotografías profesionales que ayudan a tu negocio a vender más.">
+    <meta name="keywords" content="agencia marketing digital Ecuador, diseño web, publicidad digital, fotografía comercial, producción de video, Google Ads, Meta Ads, branding">
+    <meta name="author" content="MIKA Web & Publicity Services">
+    <title>MIKA Web & Publicity Services | Tu negocio merece más clientes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-logo">MIKA</div>
+            <div class="preloader-bar"><div class="preloader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/593XXXXXXXXX?text=Hola%20MIKA,%20quiero%20más%20información" id="whatsapp-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+        <div class="whatsapp-pulse"></div>
+        <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16.004 2.667A13.22 13.22 0 002.67 15.87a13.12 13.12 0 001.794 6.63L2.667 29.333l7.063-1.85a13.27 13.27 0 006.274 1.584h.005A13.2 13.2 0 0029.333 15.87 13.22 13.22 0 0016.004 2.667zm0 24.2a10.98 10.98 0 01-5.604-1.534l-.402-.239-4.168 1.093 1.113-4.063-.263-.418a10.88 10.88 0 01-1.68-5.836A10.98 10.98 0 0116.004 4.89 10.98 10.98 0 0127.11 15.87 10.98 10.98 0 0116.004 26.867zm6.027-8.227c-.33-.165-1.956-.965-2.26-1.075-.303-.11-.524-.165-.744.165-.22.33-.854 1.075-1.047 1.296-.192.22-.385.248-.715.083-.33-.165-1.394-.514-2.655-1.638-.982-.875-1.644-1.955-1.837-2.285-.193-.33-.021-.509.145-.673.149-.148.33-.385.495-.578.165-.193.22-.33.33-.55.11-.22.055-.413-.028-.578-.083-.165-.744-1.793-1.02-2.453-.268-.645-.54-.558-.744-.568-.192-.01-.413-.012-.633-.012a1.214 1.214 0 00-.881.413c-.302.33-1.157 1.13-1.157 2.758s1.185 3.2 1.35 3.42c.165.22 2.332 3.56 5.65 4.994.789.34 1.405.544 1.884.696.792.252 1.512.216 2.082.131.635-.094 1.956-.8 2.232-1.572.275-.772.275-1.434.192-1.572-.083-.138-.303-.22-.633-.385z" fill="white"/>
+        </svg>
+        <span class="whatsapp-tooltip">¡Escríbenos!</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-icon">M</span>
+                <span class="logo-text">MIKA</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#portafolio">Portafolio</a></li>
+                <li><a href="#casos">Casos de Éxito</a></li>
+                <li><a href="#planes">Planes</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <a href="#contacto" class="nav-cta">Solicitar Cotización</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Menú">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="hero-video-bg">
+            <video autoplay muted loop playsinline id="heroVideo">
+                <source src="hero-video.mp4" type="video/mp4">
+            </video>
+            <div class="hero-overlay"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge" data-animate="fade-up">
+                <span class="badge-dot"></span>
+                Agencia #1 en Ecuador
+            </div>
+            <h1 data-animate="fade-up" data-delay="100">
+                Tu negocio merece<br>
+                <span class="gradient-text">más clientes</span>
+            </h1>
+            <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+                En <strong>MIKA Web & Publicity Services</strong> creamos páginas web, campañas publicitarias, videos y fotografías profesionales que ayudan a tu negocio a vender más.
+            </p>
+            <div class="hero-buttons" data-animate="fade-up" data-delay="300">
+                <a href="#contacto" class="btn btn-primary btn-glow">
+                    <span>Solicitar Cotización</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="https://wa.me/593XXXXXXXXX" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12.004 2A9.98 9.98 0 002 11.93a9.87 9.87 0 001.35 4.99L2 22l5.233-1.37A9.98 9.98 0 0012.004 22 9.98 9.98 0 0022 11.93 9.98 9.98 0 0012.004 2z"/></svg>
+                    <span>Hablar por WhatsApp</span>
+                </a>
+                <a href="#portafolio" class="btn btn-outline">
+                    <span>Ver Portafolio</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-animate="fade-up" data-delay="400">
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <span>Más visibilidad</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                    </div>
+                    <span>Más clientes</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                    </div>
+                    <span>Más ventas</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="mouse">
+                <div class="mouse-wheel"></div>
+            </div>
+            <span>Descubre más</span>
+        </div>
+    </section>
+
+    <!-- Problems Section -->
+    <section id="problemas">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">¿Te identificas?</span>
+                <h2>Los problemas que <span class="gradient-text">detienen tu crecimiento</span></h2>
+                <p>Si enfrentas alguno de estos problemas, es momento de actuar.</p>
+            </div>
+            <div class="problems-grid">
+                <div class="problem-card" data-animate="fade-up" data-delay="0">
+                    <div class="problem-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M8 11h6M11 8v6" opacity="0.4"/></svg>
+                    </div>
+                    <span class="problem-x">✕</span>
+                    <h3>No apareces en Google</h3>
+                    <p>Tus clientes potenciales te buscan, pero encuentran a tu competencia.</p>
+                </div>
+                <div class="problem-card" data-animate="fade-up" data-delay="100">
+                    <div class="problem-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+                    </div>
+                    <span class="problem-x">✕</span>
+                    <h3>Tu negocio no tiene página web</h3>
+                    <p>En 2025, no tener sitio web es como no existir para miles de clientes.</p>
+                </div>
+                <div class="problem-card" data-animate="fade-up" data-delay="200">
+                    <div class="problem-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <span class="problem-x">✕</span>
+                    <h3>Tu publicidad no genera resultados</h3>
+                    <p>Gastas dinero en anuncios que no convierten visitantes en clientes.</p>
+                </div>
+                <div class="problem-card" data-animate="fade-up" data-delay="300">
+                    <div class="problem-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l11.733 16h4.267l-11.733-16zM4 20l6.768-6.768M15.232 11.232L20 4"/></svg>
+                    </div>
+                    <span class="problem-x">✕</span>
+                    <h3>Tus redes sociales no venden</h3>
+                    <p>Publicas contenido pero no genera ventas ni leads calificados.</p>
+                </div>
+                <div class="problem-card" data-animate="fade-up" data-delay="400">
+                    <div class="problem-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>
+                    </div>
+                    <span class="problem-x">✕</span>
+                    <h3>Tu competencia tiene mejor presencia digital</h3>
+                    <p>Mientras tú esperas, tu competencia captura a tus clientes.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solutions Section -->
+    <section id="servicios">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Nuestros servicios</span>
+                <h2>Soluciones <span class="gradient-text">MIKA</span> para tu negocio</h2>
+                <p>No solo creamos páginas web. Creamos sistemas digitales para atraer clientes y aumentar tus ventas.</p>
+            </div>
+            <div class="solutions-grid">
+                <div class="solution-card" data-animate="fade-up" data-delay="0">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><defs><linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#6366f1"/><stop offset="100%" style="stop-color:#a855f7"/></linearGradient></defs><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M7 8l3 3-3 3M12 14h5" opacity="0.6"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Diseño Web Profesional</h3>
+                    <p>Sitios rápidos, modernos y optimizados para móviles que convierten visitantes en clientes.</p>
+                    <ul class="solution-features">
+                        <li>Responsive Design</li>
+                        <li>SEO Optimizado</li>
+                        <li>Alta Velocidad</li>
+                    </ul>
+                </div>
+                <div class="solution-card" data-animate="fade-up" data-delay="100">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18M16 10a4 4 0 01-8 0"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Tiendas Online</h3>
+                    <p>Venta de productos las 24 horas del día, los 7 días de la semana, desde cualquier lugar.</p>
+                    <ul class="solution-features">
+                        <li>E-commerce completo</li>
+                        <li>Pagos seguros</li>
+                        <li>Gestión de inventario</li>
+                    </ul>
+                </div>
+                <div class="solution-card" data-animate="fade-up" data-delay="200">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/><circle cx="18" cy="3" r="2" fill="#a855f7" stroke="none"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Publicidad Digital</h3>
+                    <p>Campañas en Google Ads y Meta Ads que generan leads y ventas reales.</p>
+                    <ul class="solution-features">
+                        <li>Google Ads</li>
+                        <li>Meta Ads</li>
+                        <li>Remarketing</li>
+                    </ul>
+                </div>
+                <div class="solution-card" data-animate="fade-up" data-delay="300">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Producción de Video</h3>
+                    <p>Videos promocionales de alta calidad que cuentan la historia de tu marca.</p>
+                    <ul class="solution-features">
+                        <li>Videos promocionales</li>
+                        <li>Reels y Shorts</li>
+                        <li>Edición profesional</li>
+                    </ul>
+                </div>
+                <div class="solution-card" data-animate="fade-up" data-delay="400">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Fotografía Comercial</h3>
+                    <p>Fotos profesionales para redes sociales, catálogos y campañas publicitarias.</p>
+                    <ul class="solution-features">
+                        <li>Producto</li>
+                        <li>Corporativa</li>
+                        <li>Redes sociales</li>
+                    </ul>
+                </div>
+                <div class="solution-card" data-animate="fade-up" data-delay="500">
+                    <div class="solution-icon-wrap">
+                        <div class="solution-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="url(#grad1)" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                        </div>
+                        <div class="solution-glow"></div>
+                    </div>
+                    <h3>Branding</h3>
+                    <p>Diseño de marca e identidad visual que distingue a tu negocio de la competencia.</p>
+                    <ul class="solution-features">
+                        <li>Logo profesional</li>
+                        <li>Identidad visual</li>
+                        <li>Manual de marca</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portafolio">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Nuestro trabajo</span>
+                <h2>Portafolio <span class="gradient-text">interactivo</span></h2>
+                <p>Resultados que hablan por sí solos.</p>
+            </div>
+            <div class="portfolio-filters" data-animate="fade-up" data-delay="100">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="web">Sitios Web</button>
+                <button class="filter-btn" data-filter="video">Videos</button>
+                <button class="filter-btn" data-filter="foto">Fotografía</button>
+                <button class="filter-btn" data-filter="diseno">Diseño Gráfico</button>
+                <button class="filter-btn" data-filter="campana">Campañas</button>
+            </div>
+            <div class="portfolio-grid" id="portfolioGrid">
+                <div class="portfolio-item" data-category="web" data-animate="fade-up">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <div class="portfolio-mockup">
+                            <div class="mockup-bar"><span></span><span></span><span></span></div>
+                            <div class="mockup-content">
+                                <div class="mockup-header"></div>
+                                <div class="mockup-text"></div>
+                                <div class="mockup-text short"></div>
+                                <div class="mockup-grid-mini">
+                                    <div></div><div></div><div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sitio Web</span>
+                        <h3>Restaurante Gourmet</h3>
+                        <p>Sitio web con reservas online y menú digital</p>
+                        <span class="portfolio-result">+250% reservas</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="web" data-animate="fade-up" data-delay="100">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <div class="portfolio-mockup">
+                            <div class="mockup-bar"><span></span><span></span><span></span></div>
+                            <div class="mockup-content">
+                                <div class="mockup-header"></div>
+                                <div class="mockup-cols">
+                                    <div class="mockup-sidebar"></div>
+                                    <div class="mockup-main">
+                                        <div class="mockup-text"></div>
+                                        <div class="mockup-text short"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Sitio Web</span>
+                        <h3>Hotel Boutique</h3>
+                        <p>Plataforma de reservas con galería inmersiva</p>
+                        <span class="portfolio-result">+180% consultas</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="video" data-animate="fade-up" data-delay="200">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <div class="portfolio-play">
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="white"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Video</span>
+                        <h3>Video Corporativo</h3>
+                        <p>Producción audiovisual para marca de lujo</p>
+                        <span class="portfolio-result">50K+ vistas</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="foto" data-animate="fade-up" data-delay="300">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);">
+                        <div class="portfolio-photo-grid">
+                            <div></div><div></div><div></div><div></div>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Fotografía</span>
+                        <h3>Catálogo Comercial</h3>
+                        <p>Sesión fotográfica profesional de productos</p>
+                        <span class="portfolio-result">+85% engagement</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="diseno" data-animate="fade-up" data-delay="100">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);">
+                        <div class="portfolio-brand">
+                            <div class="brand-circle"></div>
+                            <div class="brand-lines"><div></div><div></div></div>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Branding</span>
+                        <h3>Identidad Visual</h3>
+                        <p>Diseño completo de marca para startup</p>
+                        <span class="portfolio-result">100% satisfacción</span>
+                    </div>
+                </div>
+                <div class="portfolio-item" data-category="campana" data-animate="fade-up" data-delay="200">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%);">
+                        <div class="portfolio-chart">
+                            <div class="chart-bar" style="height: 40%"></div>
+                            <div class="chart-bar" style="height: 60%"></div>
+                            <div class="chart-bar" style="height: 45%"></div>
+                            <div class="chart-bar" style="height: 80%"></div>
+                            <div class="chart-bar" style="height: 100%"></div>
+                        </div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <span class="portfolio-tag">Campaña</span>
+                        <h3>Google Ads Campaign</h3>
+                        <p>Campaña de alto rendimiento para e-commerce</p>
+                        <span class="portfolio-result">+320% ROI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Cases Section -->
+    <section id="casos">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Resultados reales</span>
+                <h2>Casos de <span class="gradient-text">éxito</span></h2>
+                <p>Números que demuestran el impacto de nuestro trabajo.</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card" data-animate="fade-up" data-delay="0">
+                    <div class="case-header">
+                        <div class="case-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8zM6 1v3M10 1v3M14 1v3"/></svg>
+                        </div>
+                        <span class="case-type">Restaurante</span>
+                    </div>
+                    <div class="case-metric">
+                        <span class="case-number" data-target="250" data-suffix="%">0%</span>
+                        <span class="case-label">más reservas</span>
+                    </div>
+                    <div class="case-chart">
+                        <div class="mini-chart">
+                            <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                                <path class="chart-line" d="M0,55 C20,50 40,45 60,40 C80,35 100,30 120,20 C140,10 160,15 180,5 L200,2" fill="none" stroke="url(#chartGrad)" stroke-width="2"/>
+                                <path class="chart-area" d="M0,55 C20,50 40,45 60,40 C80,35 100,30 120,20 C140,10 160,15 180,5 L200,2 L200,60 L0,60 Z" fill="url(#chartGradArea)"/>
+                                <defs>
+                                    <linearGradient id="chartGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#6366f1"/>
+                                        <stop offset="100%" style="stop-color:#a855f7"/>
+                                    </linearGradient>
+                                    <linearGradient id="chartGradArea" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.3"/>
+                                        <stop offset="100%" style="stop-color:#6366f1;stop-opacity:0"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="case-details">
+                        <div class="case-detail"><span>Antes</span><span>20 reservas/mes</span></div>
+                        <div class="case-detail"><span>Después</span><span class="highlight">70 reservas/mes</span></div>
+                    </div>
+                </div>
+                <div class="case-card" data-animate="fade-up" data-delay="150">
+                    <div class="case-header">
+                        <div class="case-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                        </div>
+                        <span class="case-type">Hotel</span>
+                    </div>
+                    <div class="case-metric">
+                        <span class="case-number" data-target="180" data-suffix="%">0%</span>
+                        <span class="case-label">más consultas</span>
+                    </div>
+                    <div class="case-chart">
+                        <div class="mini-chart">
+                            <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                                <path class="chart-line" d="M0,50 C30,48 50,40 80,35 C110,28 130,22 150,15 C170,10 185,8 200,5" fill="none" stroke="url(#chartGrad2)" stroke-width="2"/>
+                                <path class="chart-area" d="M0,50 C30,48 50,40 80,35 C110,28 130,22 150,15 C170,10 185,8 200,5 L200,60 L0,60 Z" fill="url(#chartGradArea2)"/>
+                                <defs>
+                                    <linearGradient id="chartGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#ec4899"/>
+                                        <stop offset="100%" style="stop-color:#f43f5e"/>
+                                    </linearGradient>
+                                    <linearGradient id="chartGradArea2" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#ec4899;stop-opacity:0.3"/>
+                                        <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="case-details">
+                        <div class="case-detail"><span>Antes</span><span>50 consultas/mes</span></div>
+                        <div class="case-detail"><span>Después</span><span class="highlight">140 consultas/mes</span></div>
+                    </div>
+                </div>
+                <div class="case-card" data-animate="fade-up" data-delay="300">
+                    <div class="case-header">
+                        <div class="case-icon-wrap">
+                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.59 13.41l-7.17 7.17a2 2 0 01-2.83 0L2 12V2h10l8.59 8.59a2 2 0 010 2.82z"/><line x1="7" y1="7" x2="7.01" y2="7"/></svg>
+                        </div>
+                        <span class="case-type">Negocio Local</span>
+                    </div>
+                    <div class="case-metric">
+                        <span class="case-number" data-target="320" data-suffix="%">0%</span>
+                        <span class="case-label">más clientes potenciales</span>
+                    </div>
+                    <div class="case-chart">
+                        <div class="mini-chart">
+                            <svg viewBox="0 0 200 60" preserveAspectRatio="none">
+                                <path class="chart-line" d="M0,55 C25,52 45,45 70,38 C95,30 115,25 140,15 C160,8 180,5 200,2" fill="none" stroke="url(#chartGrad3)" stroke-width="2"/>
+                                <path class="chart-area" d="M0,55 C25,52 45,45 70,38 C95,30 115,25 140,15 C160,8 180,5 200,2 L200,60 L0,60 Z" fill="url(#chartGradArea3)"/>
+                                <defs>
+                                    <linearGradient id="chartGrad3" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" style="stop-color:#06b6d4"/>
+                                        <stop offset="100%" style="stop-color:#3b82f6"/>
+                                    </linearGradient>
+                                    <linearGradient id="chartGradArea3" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#06b6d4;stop-opacity:0.3"/>
+                                        <stop offset="100%" style="stop-color:#06b6d4;stop-opacity:0"/>
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="case-details">
+                        <div class="case-detail"><span>Antes</span><span>15 leads/mes</span></div>
+                        <div class="case-detail"><span>Después</span><span class="highlight">63 leads/mes</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section id="porque">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">La diferencia</span>
+                <h2>¿Por qué <span class="gradient-text">elegirnos</span>?</h2>
+                <p>MIKA vs la competencia — la diferencia es clara.</p>
+            </div>
+            <div class="comparison-table" data-animate="fade-up" data-delay="100">
+                <div class="comparison-header">
+                    <div class="comp-feature-header">Característica</div>
+                    <div class="comp-mika-header">
+                        <span class="logo-icon small">M</span> MIKA
+                    </div>
+                    <div class="comp-other-header">Competencia</div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="150">
+                    <div class="comp-feature">Atención personalizada</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="200">
+                    <div class="comp-feature">Diseño profesional</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="250">
+                    <div class="comp-feature">Estrategias enfocadas en ventas</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="300">
+                    <div class="comp-feature">Soporte continuo</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="350">
+                    <div class="comp-feature">Tecnología moderna</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+                <div class="comparison-row" data-animate="fade-up" data-delay="400">
+                    <div class="comp-feature">Resultados medibles</div>
+                    <div class="comp-mika"><span class="check">✓</span></div>
+                    <div class="comp-other"><span class="cross">✕</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Testimonios</span>
+                <h2>Lo que dicen <span class="gradient-text">nuestros clientes</span></h2>
+                <p>La satisfacción de nuestros clientes es nuestra mejor carta de presentación.</p>
+            </div>
+            <div class="testimonials-carousel" data-animate="fade-up" data-delay="100">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"MIKA transformó completamente la presencia digital de nuestro restaurante. Las reservas online aumentaron un 250% en solo 3 meses."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #667eea, #764ba2);">MC</div>
+                            <div class="author-info">
+                                <strong>María Calderón</strong>
+                                <span>Restaurante El Sabor Ecuatoriano</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"Gracias a MIKA, nuestro hotel ahora recibe consultas de todo el mundo. Su trabajo en diseño web y publicidad digital es excepcional."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #f093fb, #f5576c);">RP</div>
+                            <div class="author-info">
+                                <strong>Roberto Pacheco</strong>
+                                <span>Hotel Boutique Los Andes</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"La producción de video que hicieron para nuestra clínica fue increíble. Profesionalismo total. Ahora tenemos 3x más pacientes nuevos al mes."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">DV</div>
+                            <div class="author-info">
+                                <strong>Dra. Valeria Suárez</strong>
+                                <span>Clínica Dental VitalSmile</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p>"Desde que MIKA maneja nuestras campañas de Google Ads, las ventas de nuestra tienda se han triplicado. Son verdaderos expertos."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">JL</div>
+                            <div class="author-info">
+                                <strong>Juan López</strong>
+                                <span>TecnoStore Ecuador</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn prev" id="carouselPrev" aria-label="Anterior">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots"></div>
+                    <button class="carousel-btn next" id="carouselNext" aria-label="Siguiente">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="proceso">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Cómo trabajamos</span>
+                <h2>Nuestro <span class="gradient-text">proceso</span></h2>
+                <p>Un proceso probado para garantizar resultados extraordinarios.</p>
+            </div>
+            <div class="process-timeline">
+                <div class="timeline-line">
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="0">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+                        </div>
+                        <h3>Reunión Inicial</h3>
+                        <p>Conocemos tu negocio, objetivos y expectativas para diseñar la mejor estrategia.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="100">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 00-1-1.73l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.73l7 4a2 2 0 002 0l7-4A2 2 0 0021 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+                        </div>
+                        <h3>Análisis del Negocio</h3>
+                        <p>Estudiamos tu mercado, competencia y oportunidades de crecimiento digital.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="200">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                        </div>
+                        <h3>Estrategia Personalizada</h3>
+                        <p>Creamos un plan a medida con las acciones y herramientas ideales para tu negocio.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="300">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                        </div>
+                        <h3>Diseño y Producción</h3>
+                        <p>Nuestro equipo creativo diseña y desarrolla cada elemento con calidad premium.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="400">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3>Lanzamiento</h3>
+                        <p>Publicamos tu proyecto y activamos todas las campañas para generar resultados inmediatos.</p>
+                    </div>
+                </div>
+                <div class="process-step" data-animate="fade-up" data-delay="500">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <div class="step-icon">
+                            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <h3>Optimización Continua</h3>
+                        <p>Monitoreamos, analizamos y optimizamos constantemente para maximizar resultados.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="planes">
+        <div class="container">
+            <div class="section-header" data-animate="fade-up">
+                <span class="section-tag">Inversión</span>
+                <h2>Planes que se adaptan a <span class="gradient-text">tu negocio</span></h2>
+                <p>Elige el plan ideal para comenzar a crecer digitalmente.</p>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card" data-animate="fade-up" data-delay="0">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Emprendedor</span>
+                        <h3>Plan Emprendedor</h3>
+                        <p>Ideal para iniciar tu presencia digital</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Página web profesional
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Diseño responsive
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Optimización SEO básica
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Formulario de contacto
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Integración WhatsApp
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-full">Solicitar Cotización</a>
+                </div>
+                <div class="pricing-card featured" data-animate="fade-up" data-delay="150">
+                    <div class="pricing-popular">Más Popular</div>
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Negocio</span>
+                        <h3>Plan Negocio</h3>
+                        <p>Para negocios que buscan crecer rápido</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Todo el Plan Emprendedor
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Publicidad en Google Ads
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Publicidad en Meta Ads
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Estrategia de marketing
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Reportes mensuales
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Soporte prioritario
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary btn-glow btn-full">Solicitar Cotización</a>
+                </div>
+                <div class="pricing-card" data-animate="fade-up" data-delay="300">
+                    <div class="pricing-header">
+                        <span class="pricing-tag">Premium</span>
+                        <h3>Plan Premium</h3>
+                        <p>La solución integral para dominar tu mercado</p>
+                    </div>
+                    <ul class="pricing-features">
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Todo el Plan Negocio
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Fotografía comercial profesional
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Producción de video publicitario
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Branding completo
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Gestión de redes sociales
+                        </li>
+                        <li>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6366f1" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            Consultor dedicado
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-outline btn-full">Solicitar Cotización</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="cta-final">
+        <div class="cta-bg">
+            <div class="cta-particles"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content" data-animate="fade-up">
+                <h2>¿Listo para hacer crecer <span class="gradient-text">tu negocio</span>?</h2>
+                <p>No solo creamos páginas web. Creamos sistemas digitales para atraer clientes y aumentar tus ventas.</p>
+                <a href="#contacto" class="btn btn-giant btn-glow">
+                    <span>Solicita tu asesoría gratuita ahora</span>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info" data-animate="fade-up">
+                    <span class="section-tag">Contacto</span>
+                    <h2>Hablemos de tu <span class="gradient-text">proyecto</span></h2>
+                    <p>Completa el formulario y un especialista se pondrá en contacto contigo en menos de 24 horas.</p>
+                    <div class="contact-methods">
+                        <a href="https://wa.me/593XXXXXXXXX" class="contact-method" target="_blank" rel="noopener">
+                            <div class="contact-method-icon whatsapp-bg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M12.004 2A9.98 9.98 0 002 11.93a9.87 9.87 0 001.35 4.99L2 22l5.233-1.37A9.98 9.98 0 0012.004 22 9.98 9.98 0 0022 11.93 9.98 9.98 0 0012.004 2z"/></svg>
+                            </div>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <span>Respuesta inmediata</span>
+                            </div>
+                        </a>
+                        <a href="mailto:info@mikaservices.com" class="contact-method">
+                            <div class="contact-method-icon email-bg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <strong>Email</strong>
+                                <span>info@mikaservices.com</span>
+                            </div>
+                        </a>
+                        <div class="contact-method">
+                            <div class="contact-method-icon location-bg">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <strong>Ubicación</strong>
+                                <span>Ecuador</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-animate="fade-up" data-delay="200">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="empresa">Empresa / Negocio</label>
+                        <input type="text" id="empresa" name="empresa" placeholder="Nombre de tu empresa">
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefono">Teléfono</label>
+                            <input type="tel" id="telefono" name="telefono" placeholder="+593 XXX XXX XXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="correo">Correo electrónico</label>
+                            <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="servicio">Servicio de interés</label>
+                        <select id="servicio" name="servicio" required>
+                            <option value="" disabled selected>Selecciona un servicio</option>
+                            <option value="web">Diseño Web Profesional</option>
+                            <option value="tienda">Tienda Online</option>
+                            <option value="publicidad">Publicidad Digital</option>
+                            <option value="video">Producción de Video</option>
+                            <option value="fotografia">Fotografía Comercial</option>
+                            <option value="branding">Branding</option>
+                            <option value="integral">Solución Integral</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="mensaje">¿Cómo podemos ayudarte?</label>
+                        <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tu proyecto..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-glow btn-full" id="submitBtn">
+                        <span>Quiero Más Clientes</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                    <p class="form-note">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+                        Tu información está segura. No compartimos tus datos.
+                    </p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo footer-logo">
+                        <span class="logo-icon">M</span>
+                        <span class="logo-text">MIKA</span>
+                    </a>
+                    <p>Web & Publicity Services</p>
+                    <p class="footer-tagline">Creamos sistemas digitales para atraer clientes y aumentar tus ventas.</p>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Diseño Web</a></li>
+                        <li><a href="#servicios">Tiendas Online</a></li>
+                        <li><a href="#servicios">Publicidad Digital</a></li>
+                        <li><a href="#servicios">Producción de Video</a></li>
+                        <li><a href="#servicios">Fotografía Comercial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Empresa</h4>
+                    <ul>
+                        <li><a href="#portafolio">Portafolio</a></li>
+                        <li><a href="#casos">Casos de Éxito</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#planes">Planes</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="mailto:info@mikaservices.com">info@mikaservices.com</a></li>
+                        <li><a href="https://wa.me/593XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
+                        <li><span>Ecuador 🇪🇨</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MIKA Web & Publicity Services. Todos los derechos reservados.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                    </a>
+                    <a href="#" aria-label="TikTok">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.48 6.3 6.3 0 001.86-4.49V8.73a8.26 8.26 0 004.84 1.56v-3.45a4.85 4.85 0 01-1.12-.15z"/></svg>
+                    </a>
+                    <a href="#" aria-label="LinkedIn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2zM4 2a2 2 0 110 4 2 2 0 010-4z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
